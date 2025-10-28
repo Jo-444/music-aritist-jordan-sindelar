@@ -1,0 +1,188 @@
+/* Author: Jordan Sindelar*/
+:root {
+   --lavender: #e6e0ee; /* all of these codes in the root are colors I use through out the website*/
+   --buttercream: #F5EFD8; 
+   --greyblue: #c5dcf9;
+   --tan: #C9B59B;
+   --black:#1F1F23;
+   --purple:#512D6D;
+}
+
+.body {
+   background-color: #F5EFD8; /* this code changes the background color of the website*/
+}
+
+nav {
+    font-family: "Cormorant Garamond", serif; /* this chnages the font*/
+    color:#1F1F23; /* I wnated a darker color for my text so I changed it*/
+
+ }
+
+ nav ul {
+  flex-direction: column; /* this makes the flex a colum instead of a row on the website*/
+  padding: 0%; /* this adds padding to creat more space*/
+  margin: 0%; /* this helps keep the items from hugging the website edges*/
+  display: flex;  /* this is what makes the item a flex item*/
+ }
+
+ 
+ .hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+
+ .header {
+   color:#512D6D; /* I wanted to change the color of the text*/
+   text-align: center; /* this is to make sure the text is centered*/
+   font-family: "Cinzel Decorative", serif;
+   border: 2px solid; /* this creates a solid border around the header*/
+   border-radius: 20px; /*this creates rounded corners*/
+   padding: 5px 15px;
+   font-size: 50px; /* this changes the size of the font*/
+   
+ }
+
+ .para {
+   text-align: center;
+   font-family: "Cormorant Garamond", serif;
+   color:#1F1F23;
+   font-size: 45px;
+ }
+
+.h1{
+   color: #512D6D;
+   border: 1px solid;
+   border-radius: 15px;
+   text-align: center;
+}
+
+.h2 {
+   color:#c9b7d7;
+   border: 2px solid;
+   border-radius: 10px;
+   padding: 5px;
+   text-align: center;
+   font-family: "Cinzel Decorative", serif;
+   margin-top: -30px;
+}
+
+
+#home {
+   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img/three.jpg); /* this makes the background an image*/
+   background-position: center; /*this will center the image*/
+   height: 40vh; /* changes the hieght to 40vh*/
+    display: flex;
+    justify-content: center; /* this will align the content on the container's axis*/
+    align-items: center; 
+}
+
+
+   .hero-text {
+      
+       padding: 2rem;
+       color:#c9b7d7;                              
+      border-radius: 1px ;                        /* soft rounded corners */
+      text-align: center; /* center the text */
+       font-size: 17px;
+      font-family: "Cormorant Garamond", serif;
+                          
+    }
+
+    
+
+
+ .flex-container{
+   display:flex;
+   flex-wrap: wrap;
+   flex-direction: row;
+   padding: 20px;
+   justify-content: center;
+   margin: 1px;
+
+
+ }
+
+ .box1{
+   border: 1px solid;
+   border-radius: 8px;
+   padding: 15px;
+   background-color: #b5b5b2;
+   box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+   display: flex;
+   flex-direction: column;
+   max-width: 410px; /* this makes the width max at 410px*/
+
+ }
+
+ .box2 {
+     border: 1px solid;
+   border-radius: 8px;
+   padding: 15px;
+   background-color: #b5b5b2;
+   box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+   display: flex;
+   flex-direction: column;
+   max-width: 410px;
+
+ }
+
+ .box3 {
+    border: 1px solid;
+   border-radius: 8px;
+   padding: 15px;
+   background-color: #b5b5b2;
+   box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+   display: flex;
+   flex-direction: column;
+   max-width: 410px;
+
+ }
+
+ .box4 {
+     border: 1px solid;
+   border-radius: 8px;
+   padding: 15px;
+   background-color: #b5b5b2;
+   box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+   display: flex;
+   flex-direction: column;
+   max-width: 410px;
+
+ }
+ 
+ .video {
+   max-width: 100%;
+   margin: 0 auto;
+   position: relative; /* this changes the position to relative versus absolute*/
+   overflow: hidden; /* this ensures all overflow will not show*/
+   height: auto;
+    border: 1px solid;
+   border-radius: 8px;
+   padding: 15px;
+   background-color: #b5b5b2;
+ }
+
+ 
+ @media screen and (min-width: 760px) {
+  nav ul {
+    flex-direction: row;
+  }
+ 
+  nav ul li {
+  text-align: center;
+ }
+
+.flex-container {
+  width: 48%;
+  margin: 1%;
+}
+
+}
+
+@media screen and (min-width: 900px) {
+  .flex-container {
+    width: 33%;
+    margin: 1%;
+  }
+}
